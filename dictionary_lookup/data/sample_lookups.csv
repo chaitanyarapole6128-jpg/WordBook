@@ -1,0 +1,50 @@
+word,category,status,part_of_speech,definition,example,phonetic,synonyms,source,looked_up_at
+sustainable,literature,found,adjective,Able to be maintained without depleting resources.,The farm uses sustainable methods.,,viable; renewable,api,2026-10-24T14:42:56
+serendipity,work,found,noun,The occurrence of happy discoveries by chance.,Finding the old bookshop was pure serendipity.,,luck; fortune; chance,api,2026-10-25T06:54:02
+oblivious,work,found,adjective,Not aware of or concerned about what is happening around one.,She was oblivious to the noise.,,unaware; unmindful,api,2026-10-25T11:30:47
+zealous,work,found,adjective,Having great energy or enthusiasm for a cause.,A zealous volunteer organised the drive.,,fervent; passionate,api,2026-10-26T05:57:19
+lucid,daily life,found,adjective,Expressed clearly; easy to understand.,She wrote a lucid explanation.,,clear; coherent,api,2026-10-27T03:06:11
+supercalifragilisticexpialidocious,science,not_found,,,,,,api,2026-10-28T05:34:36
+entropy,general,found,noun,A measure of disorder or randomness in a system.,Entropy tends to increase over time.,,disorder; chaos,api,2026-10-28T20:08:41
+candid,daily life,found,adjective,Truthful and straightforward.,He gave a candid account of the failure.,,frank; honest,cache,2026-10-30T19:10:26
+ephemeral,academic,found,adjective,Lasting for a very short time.,Fashions are ephemeral.,,fleeting; transient; brief,api,2026-10-30T20:08:42
+paradigm,daily life,found,noun,A typical model or pattern of something.,The discovery shifted the scientific paradigm.,,model; framework,api,2026-10-30T21:53:09
+catalyst,literature,found,noun,Something that causes or speeds up change.,The report was a catalyst for reform.,,trigger; spur,cache,2026-10-31T02:23:05
+pragmatic,science,found,adjective,Dealing with things sensibly and realistically.,We took a pragmatic approach to the budget.,,practical; realistic,cache,2026-10-31T19:22:07
+scrutinize,general,found,verb,To examine closely and critically.,Auditors scrutinize every invoice.,,inspect; examine,api,2026-10-31T22:52:23
+vivid,work,found,adjective,"Producing strong, clear images in the mind.",She gave a vivid description of the storm.,,striking; graphic,api,2026-11-02T21:29:23
+enigma,science,found,noun,A person or thing that is mysterious or hard to understand.,The artist remains an enigma.,,mystery; puzzle,api,2026-11-03T05:20:45
+asdfgh,literature,not_found,,,,,,api,2026-11-03T07:33:41
+benevolent,work,found,adjective,Well meaning and kindly.,A benevolent donor funded the library.,,kind; charitable,api,2026-11-03T13:20:41
+algorithm,work,found,noun,A set of rules or steps for solving a problem or doing a calculation.,The search algorithm ranks pages.,,procedure; method,api,2026-11-03T22:08:15
+hypothesis,academic,found,noun,A proposed explanation made as a starting point for investigation.,The experiment tests our hypothesis.,,theory; premise,cache,2026-11-05T05:35:54
+quintessential,work,found,adjective,Representing the most perfect example of a quality.,He is the quintessential gentleman.,,typical; classic,cache,2026-11-06T03:20:59
+frugal,work,found,adjective,Careful about spending money or using resources.,They lived a frugal life.,,thrifty; economical,cache,2026-11-06T11:42:58
+ephemeral,general,found,adjective,Lasting for a very short time.,Fashions are ephemeral.,,fleeting; transient; brief,cache,2026-11-06T19:34:53
+kinetic,science,found,adjective,Relating to or resulting from motion.,A moving ball has kinetic energy.,,moving; dynamic,api,2026-11-07T00:50:30
+nostalgia,academic,found,noun,A sentimental longing for the past.,The song filled him with nostalgia.,,yearning; reminiscence,api,2026-11-07T02:40:38
+qwertyuiop,academic,not_found,,,,,,cache,2026-11-07T05:51:48
+gregarious,literature,found,adjective,Fond of company; sociable.,He is a gregarious host.,,sociable; outgoing,api,2026-11-08T07:22:32
+intuition,science,found,noun,"The ability to understand something instinctively, without conscious reasoning.",Her intuition told her something was wrong.,,instinct; hunch,api,2026-11-08T11:28:47
+tenacious,academic,found,adjective,Holding firmly to a purpose; persistent.,A tenacious reporter chased the story.,,persistent; determined,cache,2026-11-08T12:49:39
+whimsical,general,found,adjective,Playfully quaint or fanciful.,The garden had a whimsical design.,,playful; quirky,api,2026-11-10T00:03:49
+ubiquitous,literature,found,adjective,Present or found everywhere.,Smartphones are now ubiquitous.,,omnipresent; universal,cache,2026-11-10T12:49:29
+unanimous,work,found,adjective,Fully in agreement.,The vote was unanimous.,,united; agreed,api,2026-11-11T16:02:51
+o'clock,academic,not_found,,,,,,api,2026-11-12T01:25:52
+zzxyq,work,not_found,,,,,,cache,2026-11-12T03:28:12
+rhetoric,daily life,found,noun,The art of effective or persuasive speaking or writing.,The debate was full of empty rhetoric.,,oratory; eloquence,api,2026-11-12T09:25:48
+resilient,academic,found,adjective,Able to recover quickly from difficulty.,Children are often remarkably resilient.,,tough; adaptable,api,2026-11-13T12:53:55
+meticulous,literature,found,adjective,Showing great attention to detail.,He kept meticulous records.,,precise; thorough,api,2026-11-14T12:19:17
+nuance,daily life,found,noun,"A subtle difference in meaning, tone or expression.",She noticed every nuance in his voice.,,subtlety; shade,cache,2026-11-16T12:07:12
+bias,work,found,noun,Inclination or prejudice for or against something.,,,prejudice; leaning,api,2026-11-16T23:11:48
+metaphor,academic,found,noun,A figure of speech that describes something as if it were something else.,'Time is a river' is a metaphor.,,figure of speech; symbol,api,2026-11-17T05:07:09
+diligent,science,found,adjective,Showing care and effort in one's work.,A diligent student reviews notes daily.,,hardworking; careful,api,2026-11-18T00:39:00
+eloquent,science,found,adjective,Fluent and persuasive in speech or writing.,She gave an eloquent speech.,,articulate; expressive,api,2026-11-18T11:37:27
+curiosity,literature,found,noun,A strong desire to know or learn something.,Curiosity drives good science.,,interest; inquisitiveness,cache,2026-11-19T11:32:58
+ephemeral,literature,found,adjective,Lasting for a very short time.,Fashions are ephemeral.,,fleeting; transient; brief,api,2026-11-19T22:55:07
+well-being,literature,not_found,,,,,,api,2026-11-20T01:03:22
+ephemeral,work,found,adjective,Lasting for a very short time.,Fashions are ephemeral.,,fleeting; transient; brief,cache,2026-11-20T14:25:35
+paradox,general,found,noun,A statement that seems self-contradictory but may be true.,It is a paradox that less can be more.,,contradiction; anomaly,api,2026-11-20T17:05:55
+ambiguous,science,found,adjective,Open to more than one interpretation.,The ending of the film is ambiguous.,,unclear; vague,api,2026-11-21T07:36:47
+inference,academic,found,noun,A conclusion reached on the basis of evidence and reasoning.,That inference follows from the data.,,deduction; conclusion,api,2026-11-21T09:40:47
+juxtapose,work,found,verb,To place close together for contrasting effect.,The exhibit juxtaposes old and new photographs.,,contrast; compare,api,2026-11-21T14:28:55

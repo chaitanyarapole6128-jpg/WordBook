@@ -1,0 +1,564 @@
+{
+  "serendipity": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "The occurrence of happy discoveries by chance.",
+        "example": "Finding the old bookshop was pure serendipity.",
+        "synonyms": [
+          "luck",
+          "fortune",
+          "chance"
+        ]
+      }
+    ]
+  },
+  "ephemeral": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Lasting for a very short time.",
+        "example": "Fashions are ephemeral.",
+        "synonyms": [
+          "fleeting",
+          "transient",
+          "brief"
+        ]
+      }
+    ]
+  },
+  "ubiquitous": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Present or found everywhere.",
+        "example": "Smartphones are now ubiquitous.",
+        "synonyms": [
+          "omnipresent",
+          "universal"
+        ]
+      }
+    ]
+  },
+  "eloquent": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Fluent and persuasive in speech or writing.",
+        "example": "She gave an eloquent speech.",
+        "synonyms": [
+          "articulate",
+          "expressive"
+        ]
+      }
+    ]
+  },
+  "resilient": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Able to recover quickly from difficulty.",
+        "example": "Children are often remarkably resilient.",
+        "synonyms": [
+          "tough",
+          "adaptable"
+        ]
+      }
+    ]
+  },
+  "pragmatic": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Dealing with things sensibly and realistically.",
+        "example": "We took a pragmatic approach to the budget.",
+        "synonyms": [
+          "practical",
+          "realistic"
+        ]
+      }
+    ]
+  },
+  "ambiguous": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Open to more than one interpretation.",
+        "example": "The ending of the film is ambiguous.",
+        "synonyms": [
+          "unclear",
+          "vague"
+        ]
+      }
+    ]
+  },
+  "benevolent": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Well meaning and kindly.",
+        "example": "A benevolent donor funded the library.",
+        "synonyms": [
+          "kind",
+          "charitable"
+        ]
+      }
+    ]
+  },
+  "candid": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Truthful and straightforward.",
+        "example": "He gave a candid account of the failure.",
+        "synonyms": [
+          "frank",
+          "honest"
+        ]
+      }
+    ]
+  },
+  "diligent": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Showing care and effort in one's work.",
+        "example": "A diligent student reviews notes daily.",
+        "synonyms": [
+          "hardworking",
+          "careful"
+        ]
+      }
+    ]
+  },
+  "enigma": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A person or thing that is mysterious or hard to understand.",
+        "example": "The artist remains an enigma.",
+        "synonyms": [
+          "mystery",
+          "puzzle"
+        ]
+      }
+    ]
+  },
+  "frugal": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Careful about spending money or using resources.",
+        "example": "They lived a frugal life.",
+        "synonyms": [
+          "thrifty",
+          "economical"
+        ]
+      }
+    ]
+  },
+  "gregarious": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Fond of company; sociable.",
+        "example": "He is a gregarious host.",
+        "synonyms": [
+          "sociable",
+          "outgoing"
+        ]
+      }
+    ]
+  },
+  "hypothesis": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A proposed explanation made as a starting point for investigation.",
+        "example": "The experiment tests our hypothesis.",
+        "synonyms": [
+          "theory",
+          "premise"
+        ]
+      }
+    ]
+  },
+  "intuition": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "The ability to understand something instinctively, without conscious reasoning.",
+        "example": "Her intuition told her something was wrong.",
+        "synonyms": [
+          "instinct",
+          "hunch"
+        ]
+      }
+    ]
+  },
+  "juxtapose": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "verb",
+        "definition": "To place close together for contrasting effect.",
+        "example": "The exhibit juxtaposes old and new photographs.",
+        "synonyms": [
+          "contrast",
+          "compare"
+        ]
+      }
+    ]
+  },
+  "kinetic": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Relating to or resulting from motion.",
+        "example": "A moving ball has kinetic energy.",
+        "synonyms": [
+          "moving",
+          "dynamic"
+        ]
+      }
+    ]
+  },
+  "lucid": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Expressed clearly; easy to understand.",
+        "example": "She wrote a lucid explanation.",
+        "synonyms": [
+          "clear",
+          "coherent"
+        ]
+      }
+    ]
+  },
+  "meticulous": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Showing great attention to detail.",
+        "example": "He kept meticulous records.",
+        "synonyms": [
+          "precise",
+          "thorough"
+        ]
+      }
+    ]
+  },
+  "nostalgia": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A sentimental longing for the past.",
+        "example": "The song filled him with nostalgia.",
+        "synonyms": [
+          "yearning",
+          "reminiscence"
+        ]
+      }
+    ]
+  },
+  "oblivious": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Not aware of or concerned about what is happening around one.",
+        "example": "She was oblivious to the noise.",
+        "synonyms": [
+          "unaware",
+          "unmindful"
+        ]
+      }
+    ]
+  },
+  "paradox": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A statement that seems self-contradictory but may be true.",
+        "example": "It is a paradox that less can be more.",
+        "synonyms": [
+          "contradiction",
+          "anomaly"
+        ]
+      }
+    ]
+  },
+  "quintessential": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Representing the most perfect example of a quality.",
+        "example": "He is the quintessential gentleman.",
+        "synonyms": [
+          "typical",
+          "classic"
+        ]
+      }
+    ]
+  },
+  "rhetoric": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "The art of effective or persuasive speaking or writing.",
+        "example": "The debate was full of empty rhetoric.",
+        "synonyms": [
+          "oratory",
+          "eloquence"
+        ]
+      }
+    ]
+  },
+  "scrutinize": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "verb",
+        "definition": "To examine closely and critically.",
+        "example": "Auditors scrutinize every invoice.",
+        "synonyms": [
+          "inspect",
+          "examine"
+        ]
+      }
+    ]
+  },
+  "tenacious": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Holding firmly to a purpose; persistent.",
+        "example": "A tenacious reporter chased the story.",
+        "synonyms": [
+          "persistent",
+          "determined"
+        ]
+      }
+    ]
+  },
+  "unanimous": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Fully in agreement.",
+        "example": "The vote was unanimous.",
+        "synonyms": [
+          "united",
+          "agreed"
+        ]
+      }
+    ]
+  },
+  "vivid": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Producing strong, clear images in the mind.",
+        "example": "She gave a vivid description of the storm.",
+        "synonyms": [
+          "striking",
+          "graphic"
+        ]
+      }
+    ]
+  },
+  "whimsical": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Playfully quaint or fanciful.",
+        "example": "The garden had a whimsical design.",
+        "synonyms": [
+          "playful",
+          "quirky"
+        ]
+      }
+    ]
+  },
+  "zealous": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Having great energy or enthusiasm for a cause.",
+        "example": "A zealous volunteer organised the drive.",
+        "synonyms": [
+          "fervent",
+          "passionate"
+        ]
+      }
+    ]
+  },
+  "algorithm": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A set of rules or steps for solving a problem or doing a calculation.",
+        "example": "The search algorithm ranks pages.",
+        "synonyms": [
+          "procedure",
+          "method"
+        ]
+      }
+    ]
+  },
+  "entropy": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A measure of disorder or randomness in a system.",
+        "example": "Entropy tends to increase over time.",
+        "synonyms": [
+          "disorder",
+          "chaos"
+        ]
+      }
+    ]
+  },
+  "catalyst": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "Something that causes or speeds up change.",
+        "example": "The report was a catalyst for reform.",
+        "synonyms": [
+          "trigger",
+          "spur"
+        ]
+      }
+    ]
+  },
+  "metaphor": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A figure of speech that describes something as if it were something else.",
+        "example": "'Time is a river' is a metaphor.",
+        "synonyms": [
+          "figure of speech",
+          "symbol"
+        ]
+      }
+    ]
+  },
+  "paradigm": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A typical model or pattern of something.",
+        "example": "The discovery shifted the scientific paradigm.",
+        "synonyms": [
+          "model",
+          "framework"
+        ]
+      }
+    ]
+  },
+  "sustainable": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "adjective",
+        "definition": "Able to be maintained without depleting resources.",
+        "example": "The farm uses sustainable methods.",
+        "synonyms": [
+          "viable",
+          "renewable"
+        ]
+      }
+    ]
+  },
+  "inference": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A conclusion reached on the basis of evidence and reasoning.",
+        "example": "That inference follows from the data.",
+        "synonyms": [
+          "deduction",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "nuance": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A subtle difference in meaning, tone or expression.",
+        "example": "She noticed every nuance in his voice.",
+        "synonyms": [
+          "subtlety",
+          "shade"
+        ]
+      }
+    ]
+  },
+  "bias": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "Inclination or prejudice for or against something.",
+        "example": "The study accounted for researcher bias.",
+        "synonyms": [
+          "prejudice",
+          "leaning"
+        ]
+      }
+    ]
+  },
+  "curiosity": {
+    "phonetic": "",
+    "meanings": [
+      {
+        "part_of_speech": "noun",
+        "definition": "A strong desire to know or learn something.",
+        "example": "Curiosity drives good science.",
+        "synonyms": [
+          "interest",
+          "inquisitiveness"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+word,category,part_of_speech,definition,example,synonyms,looked_up_at
+gossamer,literature,noun,"A fine, filmy substance; something light and insubstantial.",A gossamer veil.,delicate; sheer,2026-11-20T09:15:00
+laconic,literature,adjective,Using very few words.,His laconic reply ended the talk.,terse; concise,2026-11-20T10:02:00
+quorum,work,noun,The minimum number of members needed to hold a meeting.,We lack a quorum.,,2026-11-21
+mitigate,work,verb,To make less severe or serious.,Sandbags mitigate flood damage.,alleviate; reduce,2026-11-21T14:30:00
+,work,noun,Blank word - should be rejected.,,,2026-11-21T15:00:00
+abc123,general,noun,Contains digits - should be rejected.,,,2026-11-21T15:05:00
+two words,general,noun,Has a space - should be rejected.,,,2026-11-21T15:10:00
+verbose,academic,adjective,Using more words than needed.,A verbose essay.,wordy,yesterday
+tangible,science,adjective,,,,2026-11-22T08:00:00
+laconic,literature,adjective,Using very few words.,Duplicate of an earlier row.,terse,2026-11-20T10:02:00
+osmosis,science,noun,Gradual absorption of ideas or the movement of solvent through a membrane.,Learned by osmosis.,absorption,2026-11-22T11:45:00
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,general,noun,Far too long - should be rejected.,,,2026-11-22T12:00:00
